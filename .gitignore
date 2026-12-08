@@ -1,0 +1,9 @@
+data/
+typescript/data/
+typescript/packages/
+__pycache__/
+.venv/
+venv/
+*.csv
+*.zip
+issue-draft.md
